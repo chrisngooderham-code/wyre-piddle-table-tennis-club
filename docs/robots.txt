@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wyrepiddletabletennisclub.co.uk/sitemap.xml

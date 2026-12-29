@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "cgi-kit-sponsor",
+    "date": null,
+    "category": "Club news",
+    "title": "CGI joins us as club kit sponsor",
+    "summary": "We are delighted to welcome CGI as our club kit sponsor.",
+    "body": [
+      "Thank you to CGI for supporting Wyre Piddle Table Tennis Club as our club kit sponsor.",
+      "We look forward to sharing photographs of our new club kit."
+    ],
+    "image": null,
+    "sort_date": "2026-12-29"
+  },
+  {
+    "slug": "tte-membership-guide",
+    "date": "2026-09-06",
+    "category": "Membership",
+    "title": "Updated Table Tennis England joining guide",
+    "summary": "A step-by-step guide to registering as a Compete member and adding our club and league to your profile.",
+    "body": [
+      "The club has an updated 2026 guide to joining Table Tennis England as a Compete member and adding Worcester Table Tennis League and Wyre Piddle Table Tennis Club to your profile."
+    ],
+    "link": "documents/tte-joining-2026.pdf",
+    "linkLabel": "Download the joining guide (PDF)",
+    "image": null
+  },
+  {
+    "slug": "awards-pathway",
+    "date": "2026-08-28",
+    "category": "Coaching & awards",
+    "title": "Develop your skills with the TT Awards Pathway",
+    "summary": "From September 2026, club players can work towards the Bronze and Silver awards.",
+    "body": [
+      "From September 2026 the club is working towards Bronze and Silver awards in the TT Awards Pathway. The structured programme helps players develop table tennis skills and recognise their progress.",
+      "Visit the Awards Pathway website for information about the awards."
+    ],
+    "link": "https://ttawardspathway.co.uk/",
+    "linkLabel": "Explore the TT Awards Pathway",
+    "image": "assets/club-practice.jpg",
+    "alt": "Players practising at Pershore Leisure Centre"
+  },
+  {
+    "slug": "league-season-2026-27",
+    "date": "2026-08-28",
+    "category": "League",
+    "title": "Eight teams for the 2026/27 season",
+    "summary": "Two teams in Division 1, two in Division 2 and four in the Best of 3 division.",
+    "body": [
+      "Our eight teams are competing in the Worcester Table Tennis League this season, with home fixtures in Wyre Piddle and Pinvin.",
+      "Best of 3 offers a shorter match format, particularly suited to newer players and young players aged 10 and above."
+    ],
+    "link": "teams.html",
+    "linkLabel": "See our league teams",
+    "image": "assets/tournament.jpg",
+    "alt": "Club members at an annual tournament"
+  }
+]
