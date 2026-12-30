@@ -1,16 +1,138 @@
 [
   {
     "slug": "cgi-kit-sponsor",
-    "date": null,
+    "date": "2026-12-30",
     "category": "Club news",
-    "title": "CGI joins us as club kit sponsor",
-    "summary": "We are delighted to welcome CGI as our club kit sponsor.",
+    "title": "CGI sponsors our new club kit",
+    "summary": "Our new red and black club tops are here, proudly featuring CGI as our club kit sponsor.",
     "body": [
-      "Thank you to CGI for supporting Wyre Piddle Table Tennis Club as our club kit sponsor.",
-      "We look forward to sharing photographs of our new club kit."
+      "We are delighted to welcome CGI as Wyre Piddle Table Tennis Club’s kit sponsor. The new club tops have arrived, and members are already wearing them proudly.",
+      "A big thank you to CGI for supporting our club. We look forward to wearing our new kit in the Worcester Table Tennis League and at club events."
     ],
-    "image": null,
-    "sort_date": "2026-12-29"
+    "image": "assets/2026-cgi-club-kit.webp",
+    "alt": "Wyre Piddle Table Tennis Club members wearing the new red and black CGI-sponsored club tops",
+    "link": "club.html#kit",
+    "linkLabel": "Club kit information"
+  },
+  {
+    "slug": "christmas-party-2026",
+    "date": "2026-12-30",
+    "category": "Club news",
+    "title": "Christmas fun at Wyre Piddle TTC",
+    "summary": "Club members enjoyed a festive get-together – with table tennis on a slightly smaller table than usual!",
+    "body": [
+      "Members of Wyre Piddle Table Tennis Club got together for our 2026 Christmas party. Even away from the usual tables, there was still time for a game of table tennis.",
+      "Thank you to everyone who joined in and helped make it an enjoyable festive occasion."
+    ],
+    "image": "assets/2026-christmas-party.webp",
+    "alt": "Club members playing miniature table tennis at the Christmas party"
+  },
+  {
+    "slug": "club-competition-winners-2026",
+    "date": "2026-12-30",
+    "category": "Achievements",
+    "title": "2026 Ray Griffiths Memorial Cup and Novice Singles",
+    "summary": "Congratulations to Sam Butts and Alex Brousas, and to Gabriel, our 2026 competition winners.",
+    "body": [
+      "Our annual Ray Griffiths Memorial Cup commemorates the founder of Wyre Piddle Table Tennis Club, who established the club on 2 November 1981. Congratulations to Sam Butts and Alex Brousas, the 2026 winners, and to runners-up Chris Hemmings and Jon Butts.",
+      "Congratulations also to Gabriel, the winner of the 2026 Novice Singles, and Jonathan, the runner-up.",
+      "The 2026 results and photographs are now in our permanent club honours archive."
+    ],
+    "image": "assets/2026-ray-griffiths-cup-winners.webp",
+    "alt": "Sam Butts and Alex Brousas, 2026 Ray Griffiths Memorial Cup winners",
+    "gallery": [
+      {
+        "image": "assets/2026-ray-griffiths-cup-winners.webp",
+        "alt": "Sam Butts and Alex Brousas with their trophies",
+        "caption": "Ray Griffiths Memorial Cup winners: Sam Butts and Alex Brousas."
+      },
+      {
+        "image": "assets/2026-ray-griffiths-cup-runners-up.webp",
+        "alt": "Chris Hemmings and Jon Butts with their trophies",
+        "caption": "Ray Griffiths Memorial Cup runners-up: Chris Hemmings and Jon Butts."
+      },
+      {
+        "image": "assets/2026-novice-singles.webp",
+        "alt": "Gabriel (left) and Jonathan (right) with their trophies",
+        "caption": "Novice Singles: Gabriel (left), winner; Jonathan (right), runner-up."
+      }
+    ],
+    "link": "history.html#honours",
+    "linkLabel": "Explore the club honours archive"
+  },
+  {
+    "slug": "worcester-league-championships-2026",
+    "date": "2026-12-30",
+    "category": "League",
+    "title": "Wyre Piddle celebrates success at the 2026 league championships",
+    "summary": "Our club hosted the Worcester Table Tennis League annual championships, with five titles won by Wyre Piddle players and a number of runners-up.",
+    "body": [
+      "Looking back at the 2026 Worcester Table Tennis League Championships, Wyre Piddle Table Tennis Club was proud to host the annual event. Our players had an excellent set of results across the competitions.",
+      "Craig Witheford won the Open Singles and Harry Moore took the Junior Singles title, with Millie Boreham finishing runner-up. Millie also reached the Ladies Singles final.",
+      "In the Division 2 Singles, Chris Gooderham was champion and fellow Wyre Piddle player Joseph Lobbs was runner-up. Findlay Boreham won the Division 3 Singles.",
+      "Craig Witheford and Eamon Tan won the Handicap Drawn Doubles, with Chris Gooderham and Phil Harrison finishing runners-up.",
+      "Congratulations to all our players and thanks to everyone who helped organise and umpire the championships. The league published the full results on 13 April 2026, with photographs from the trophy presentations shared in June."
+    ],
+    "image": "assets/2026-drawn-doubles-runners-up.jpg",
+    "alt": "Chris Gooderham and Phil Harrison with their Drawn Doubles runners-up trophies",
+    "gallery": [
+      {
+        "image": "assets/2026-division-2-singles.jpg",
+        "alt": "Chris Gooderham holding his trophies",
+        "caption": "Chris Gooderham – Division 2 Singles champion, 2026."
+      },
+      {
+        "image": "assets/2026-drawn-doubles-runners-up.jpg",
+        "alt": "Chris Gooderham and Phil Harrison holding their trophies",
+        "caption": "Chris Gooderham and Phil Harrison – Drawn Doubles runners-up, 2026."
+      }
+    ],
+    "links": [
+      {
+        "url": "https://worcester.ttleagues.com/article/wttlchampionshipwinners",
+        "label": "Full championship results"
+      },
+      {
+        "url": "https://worcester.ttleagues.com/article/wttlwinnerphotos2526",
+        "label": "League winner photographs"
+      }
+    ]
+  },
+  {
+    "slug": "brendan-praet-inspirational-story-2026",
+    "date": "2026-12-30",
+    "category": "Achievements",
+    "title": "Brendan Praet wins Inspirational Story of the Year",
+    "summary": "Congratulations to Wyre Piddle’s Brendan Praet on his national Pride of Table Tennis award.",
+    "body": [
+      "We are delighted to celebrate Brendan Praet, a member of Wyre Piddle Table Tennis Club who plays for Wyre Knot. Brendan won Inspirational Story of the Year 2026 at the Pride of Table Tennis awards in London.",
+      "His determination, skill and commitment to table tennis are an inspiration to his teammates and the wider table tennis community. Congratulations, Brendan, from everyone at the club!",
+      "The Worcester Table Tennis League shared the news on 19 June 2026. Read their tribute below."
+    ],
+    "links": [
+      {
+        "url": "https://worcester.ttleagues.com/article/inspirationalplayeroftheyearfinalist2026",
+        "label": "Read the league’s report"
+      }
+    ]
+  },
+  {
+    "slug": "wyre-sparks-team-of-the-month-march-2026",
+    "date": "2026-12-30",
+    "category": "League",
+    "title": "Wyre Sparks featured as March 2026 Team of the Month",
+    "summary": "The Worcester Table Tennis League recognised Wyre Sparks after a strong 2025/26 Division 2 campaign.",
+    "body": [
+      "Wyre Sparks were the Worcester Table Tennis League’s featured Team of the Month in March 2026, following a sixth-place finish in Division 2 in the 2025/26 season.",
+      "The feature celebrated the contributions of captain Chris Gooderham, Josh Sanders, Troy Amphlett, Millie Boreham and Shivam Bhalla. It highlighted how the players had developed their games and put in impressive performances over the season.",
+      "Well done to the whole team. The original league feature was published on 23 March 2026."
+    ],
+    "links": [
+      {
+        "url": "https://worcester.ttleagues.com/article/teamofthemonthmarch2026",
+        "label": "Read the Team of the Month feature"
+      }
+    ]
   },
   {
     "slug": "tte-membership-guide",

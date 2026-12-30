@@ -71,7 +71,7 @@ def card(title,desc,link,label,img=None,alt=None,visual=''):
 def date_label(d):return date.fromisoformat(d).strftime('%d %B %Y').lstrip('0') if d else 'Club update'
 def ncard(n):
  img=f'<img src="{esc(n["image"])}" alt="{esc(n.get("alt",""))}" loading="lazy">' if n.get('image') else ''
- return f'<article class="card news-card {"has-image" if img else ""}" data-news data-category="{esc(n["category"])}">{img}<div class="card-body"><div class="meta">{esc(date_label(n["date"]))} · {esc(n["category"])}</div><h3>{a("news-"+n["slug"]+".html",n["title"])}</h3><p>{esc(n["summary"])}</p>{a("news-"+n["slug"]+".html","Read more","plain-link")}</div></article>'
+ return f'<article class="card news-card {"has-image" if img else ""}{" portrait-cover" if n.get("gallery") else ""}" data-news data-category="{esc(n["category"])}">{img}<div class="card-body"><div class="meta">{esc(date_label(n["date"]))} · {esc(n["category"])}</div><h3>{a("news-"+n["slug"]+".html",n["title"])}</h3><p>{esc(n["summary"])}</p>{a("news-"+n["slug"]+".html","Read more","plain-link")}</div></article>'
 award_visual='<div class="award-visual"><div class="medals" aria-hidden="true"><i></i><i></i><i></i><i></i></div><strong>Table Tennis<br>Awards Pathway</strong></div>'
 home=f'''<section class="hero"><div class="hero-copy"><div class="eyebrow">Find your game</div><h1>Wyre Piddle Table Tennis Club</h1><p>From your first rally to competitive league table tennis, join a friendly club for all ages and abilities in Pershore, Wyre Piddle and Pinvin, Worcestershire.</p><div class="actions">{btn('play.html','Come & play')}{btn('teams.html','Teams & results','ghost')}</div></div><div class="hero-image"><img src="assets/practice.jpg" alt="Wyre Piddle club members playing table tennis at a practice session" fetchpriority="high"></div></section>
 <div class="session-strip"><div class="container"><div class="slot"><b>Sunday sessions</b><small>Pershore Leisure Centre</small></div><div class="slot"><b>3–4pm</b><small>Coach-led practice</small></div><div class="slot"><b>4–5pm</b><small>Social mix-in</small></div><div class="slot"><b>£4 / session</b><small>or £12 / month</small></div></div></div>'''
@@ -109,6 +109,7 @@ docs=[('documents/tte-joining-2026.pdf','Joining Table Tennis England','Updated 
 cbody=hero('Club information','Everything members need, from joining the club and ordering kit to our safeguarding policy and constitution.')
 cbody+=section('<div class="grid-2"><div class="prose"><h2 style="margin-top:0">Joining the club</h2><p>Come along to our Sunday practice at Pershore Leisure Centre. New players should email Chris Gooderham before their first session. For competitive league play, our updated guide explains how to join Table Tennis England as a Compete member and connect your profile to the Worcester league and Wyre Piddle club.</p>'+btn('documents/tte-joining-2026.pdf','Download TTE joining guide')+'</div><div class="detail"><h3>Membership & sessions</h3><p>Practice: £4 per session or £12 per month by standing order.</p><p>Payment by bank transfer, card or cash.</p><p>'+a('play.html','Sunday session information')+'</p><p>'+a('venues.html','Club venues')+'</p><p>'+a('contact.html','Contact the club')+'</p></div></div>')
 cbody+=section(f'<div id="kit" class="sponsor"><div><h2>Club kit</h2><p>CGI is our club kit sponsor. Thank you for your support.</p><p>Our existing club clothing order page is available below. Please contact us about the latest kit before ordering.</p><div class="actions" style="margin-top:15px">{btn("https://thebigbadgetheory.co.uk/wyre-piddle-table-tennis-42-c.asp","View club clothing","secondary")}</div></div><div class="sponsor-logo"><img src="assets/cgi-logo.webp" alt="CGI" width="1255" height="584"></div></div>','soft compact')
+cbody+=section('<div class="feature"><img src="assets/2026-cgi-club-kit.webp" alt="Club members wearing our new CGI-sponsored red and black tops" loading="lazy"><div><h2>Our new club tops</h2><p>Members wearing their new club kit featuring sponsor CGI.</p>'+a('news-cgi-kit-sponsor.html','Read the club kit news','plain-link')+'</div></div>','compact')
 cbody+=section(sh('Policies & documents','Current club documents and membership guidance, available directly from our website.')+'<div class="docs">'+''.join(doc(*d) for d in docs)+'</div><p>To submit your completed club contact form, email '+a('mailto:'+email,email)+'.</p><p>'+a('conduct.html','Read the club code of conduct for players and parents / guardians')+'</p>')
 page('club.html','Club membership, kit & policies','Join Wyre Piddle Table Tennis Club, download the TTE membership guide, club constitution, safeguarding policy and contact form. Club kit sponsored by CGI.',cbody)
 conduct=hero('Code of conduct','The club is committed to a fun, competitive and respectful environment for everyone.')
@@ -119,9 +120,25 @@ hbody+=section(f'<div class="feature"><div><div class="eyebrow">2 November 1981<
 def honours_card(title,desc,key):
  winners=honours[key]
  if not winners:return f'<article class="honour-card"><h3>{esc(title)}</h3><p>{esc(desc)}</p><p class="empty">Past winners and photographs will be added to the honours archive.</p></article>'
- items=''.join(f'<figure>{("<img src="+chr(34)+esc(w["image"])+chr(34)+" alt="+chr(34)+esc(w.get("alt","Winner photo"))+chr(34)+">") if w.get("image") else ""}<figcaption><b>{esc(str(w["year"]))}</b> · {esc(w["winner"])}</figcaption></figure>' for w in winners)
- return f'<article class="honour-card"><h3>{esc(title)}</h3><p>{esc(desc)}</p><div class="winner-grid">{items}</div></article>'
-hbody+=section(sh('Annual club competitions','Our honours boards will record the results and celebrate the winners of both competitions.')+'<div class="grid-2">'+honours_card('Ray Griffiths Memorial Cup','An annual competition in memory of the club’s founder.','ray_griffiths_memorial_cup')+honours_card('Novice Singles','Our annual novice singles competition.','novice_singles')+'</div>','soft')
+ def honour_photo(path,alt,caption):
+  img=f'<a href="{esc(path)}"><img src="{esc(path)}" alt="{esc(alt)}" loading="lazy"></a>' if path else ''
+  return f'<figure>{img}<figcaption>{caption}</figcaption></figure>'
+ records=[]
+ for w in sorted(winners,key=lambda w:w['year'],reverse=True):
+  winner=esc(w['winner'])
+  runner=esc(w.get('runner_up',''))
+  caption=f'<b>Winner{"s" if " and " in w["winner"] else ""}:</b> {winner}'
+  if w.get('photo_includes_runner_up') and runner:
+   caption+=f'<br><b>Runner-up:</b> {runner}'
+  photos=honour_photo(w.get('image'),w.get('alt','Winner photo'),caption)
+  if w.get('runner_up_image'):
+   photos+=honour_photo(w['runner_up_image'],w.get('runner_up_alt','Runner-up photo'),f'<b>Runners-up:</b> {runner}')
+  elif runner and not w.get('photo_includes_runner_up'):
+   photos+=f'<figure><figcaption><b>Runner-up:</b> {runner}</figcaption></figure>'
+  records.append(f'<div class="honour-year"><h4>{esc(str(w["year"]))}</h4><div class="winner-grid{" single-photo" if w.get("photo_includes_runner_up") else ""}">{photos}</div></div>')
+ return f'<article class="honour-card"><h3>{esc(title)}</h3><p>{esc(desc)}</p>{"".join(records)}</article>'
+
+hbody+=section('<div id="honours">'+sh('Annual club competitions','Celebrating our champions and runners-up through the years.')+'<div class="grid-2">'+honours_card('Ray Griffiths Memorial Cup','An annual competition in memory of the club’s founder.','ray_griffiths_memorial_cup')+honours_card('Novice Singles','Our annual novice singles competition.','novice_singles')+'</div></div>','soft')
 hbody+=section(sh('Club life through the years')+'<div class="grid-2"><article class="card"><img src="assets/practice.jpg" alt="Practice session"><div class="card-body"><h3>Practice sessions</h3></div></article><article class="card"><img src="assets/tournament.jpg" alt="Annual club tournament group photograph"><div class="card-body"><h3>Annual club tournament</h3></div></article></div>')
 page('history.html','Club history & honours since 1981','Founded by Ray Griffiths on 2 November 1981. Explore Wyre Piddle Table Tennis Club history, the annual Ray Griffiths Memorial Cup and Novice Singles.',hbody)
 nbody=hero('Club news','The latest updates, announcements and achievements from Wyre Piddle Table Tennis Club.')
@@ -130,8 +147,17 @@ nbody+=section('<div class="filter-row"><label for="news-search">Search news</la
 page('news.html','Club news','Latest club news, coaching, awards, sponsor updates, league announcements and achievements from Wyre Piddle Table Tennis Club.',nbody)
 for n in news:
  body=hero(n['title'],n['summary'],date_label(n['date'])+' · '+n['category'])
- pic=f'<img src="{esc(n["image"])}" alt="{esc(n.get("alt",""))}" style="width:100%;border-radius:5px;margin-bottom:25px">' if n.get('image') else ''
- body+=section('<article class="prose">'+pic+''.join('<p>'+esc(p)+'</p>' for p in n['body'])+(btn(n['link'],n['linkLabel']) if n.get('link') else '')+'<p>'+a('news.html','Back to all club news')+'</p></article>')
+ gallery=n.get('gallery',[])
+ pic=f'<img src="{esc(n["image"])}" alt="{esc(n.get("alt",""))}" style="width:100%;border-radius:5px;margin-bottom:25px">' if n.get('image') and not gallery else ''
+ photos=''
+ if gallery:
+  photos='<h2>Photographs</h2><div class="news-gallery">'+''.join(
+   f'<figure><a href="{esc(g["image"])}"><img src="{esc(g["image"])}" alt="{esc(g.get("alt",""))}" loading="lazy"></a><figcaption>{esc(g["caption"])}</figcaption></figure>' for g in gallery
+  )+'</div>'
+ links=n.get('links',[])
+ if n.get('link') and links: links=[{'url':n['link'],'label':n['linkLabel']}]+links
+ more='<div class="actions news-links">'+''.join(btn(l['url'],l['label'],'secondary' if i else '') for i,l in enumerate(links))+'</div>' if links else (btn(n['link'],n['linkLabel']) if n.get('link') else '')
+ body+=section('<article class="prose">'+pic+''.join('<p>'+esc(p)+'</p>' for p in n['body'])+photos+more+'<p>'+a('news.html','Back to all club news')+'</p></article>')
  page('news-'+n['slug']+'.html',n['title'],n['summary'],body,'news.html',{'headline':n['title'],'description':n['summary'],**({'datePublished':n['date']} if n['date'] else {})},n.get('image'),n.get('alt'))
 contact=hero('Contact us','Interested in joining, returning to table tennis or finding out more? We would love to hear from you.')
 contact+=section(f'<div class="grid-2"><div class="contact-box"><h2>Get in touch</h2><p>Contact Chris Gooderham before attending your first practice session.</p><p><a href="mailto:{email}">{email}</a></p>{btn("mailto:"+email,"Send an email")}</div><div class="detail"><h3>Visit us</h3><p>Sunday practice: 3–5pm at Pershore Leisure Centre, King George’s Way, Pershore, WR10 1QU.</p><p>League matches: Wyre Piddle Village Hall and Pinvin Memorial Hall.</p><div class="actions" style="margin-top:15px">{btn("venues.html","Venue details & maps","secondary")}{btn(fb,"Facebook","secondary")}</div></div></div><div class="callout"><h3>Club contact form</h3><p>All players attending Sunday sessions should download and complete the contact and membership form in block capitals, then email it to Chris Gooderham.</p><p>{a("documents/club-contact-form-2027.pdf","Download the contact and membership form (PDF)","button",download=True)}</p></div>')

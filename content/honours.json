@@ -1,4 +1,23 @@
 {
-  "ray_griffiths_memorial_cup": [],
-  "novice_singles": []
+  "ray_griffiths_memorial_cup": [
+    {
+      "year": 2026,
+      "winner": "Sam Butts and Alex Brousas",
+      "runner_up": "Chris Hemmings and Jon Butts",
+      "image": "assets/2026-ray-griffiths-cup-winners.webp",
+      "alt": "Sam Butts and Alex Brousas with the Ray Griffiths Memorial Cup and trophy",
+      "runner_up_image": "assets/2026-ray-griffiths-cup-runners-up.webp",
+      "runner_up_alt": "Chris Hemmings and Jon Butts with their runners-up trophies"
+    }
+  ],
+  "novice_singles": [
+    {
+      "year": 2026,
+      "winner": "Gabriel",
+      "runner_up": "Jonathan",
+      "image": "assets/2026-novice-singles.webp",
+      "alt": "Gabriel (left), Novice Singles winner, and Jonathan (right), runner-up",
+      "photo_includes_runner_up": true
+    }
+  ]
 }
