@@ -203,5 +203,25 @@
         "caption": "Members put the advice into practice at the tables."
       }
     ]
+  },
+  {
+    "slug": "remembering-ray-griffiths-2023",
+    "date": null,
+    "display_date": "2023",
+    "sort_date": "2023",
+    "category": "Club news",
+    "title": "Remembering our founder, Ray Griffiths",
+    "summary": "We remember Ray Griffiths, who founded Wyre Piddle Table Tennis Club in 1981 and sadly passed away in 2023.",
+    "body": [
+      "It was with great sadness that we lost Ray Griffiths in 2023. Ray founded Wyre Piddle Table Tennis Club on 2 November 1981, laying the foundations for the club we know today.",
+      "His legacy lives on in the club and in the annual Ray Griffiths Memorial Cup, held in his memory.",
+      "The photograph shows Ray with his lovely wife Glenda, who has also sadly passed away. Both are fondly remembered, and our thoughts are with their family and friends."
+    ],
+    "image": "assets/ray-and-glenda-griffiths.webp",
+    "alt": "Ray Griffiths, founder of Wyre Piddle Table Tennis Club, with his wife Glenda",
+    "image_caption": "Ray Griffiths with his wife, Glenda.",
+    "image_max_width": 240,
+    "link": "history.html#founder",
+    "linkLabel": "Our club history and honours"
   }
 ]
