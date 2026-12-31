@@ -176,5 +176,32 @@
     "linkLabel": "See our league teams",
     "image": "assets/tournament.jpg",
     "alt": "Club members at an annual tournament"
+  },
+  {
+    "slug": "craig-bryant-service-and-return-2025",
+    "date": "2025-11-23",
+    "category": "Coaching & awards",
+    "title": "The TT Service Guy visits Wyre Piddle TTC",
+    "summary": "Craig Bryant joined our club in November 2025 for a special session focusing on service and return.",
+    "body": [
+      "In November 2025 we were delighted to welcome Craig Bryant, known as The TT Service Guy, to Wyre Piddle Table Tennis Club.",
+      "Craig shared practical tips on service and return, with club members having the opportunity to watch his demonstrations and put the advice into practice at the tables.",
+      "A big thank you to Craig for visiting the club and sharing his expertise!"
+    ],
+    "image": "assets/2025-craig-bryant-demonstration.webp",
+    "alt": "Craig Bryant delivering a service and return coaching session to club members",
+    "wide_gallery": true,
+    "gallery": [
+      {
+        "image": "assets/2025-craig-bryant-demonstration.webp",
+        "alt": "Club members watching a service and return demonstration during Craig Bryant's visit",
+        "caption": "Craig Bryant shares tips on service and return."
+      },
+      {
+        "image": "assets/2025-craig-bryant-practice.webp",
+        "alt": "Club members practising at the tables during the coaching session",
+        "caption": "Members put the advice into practice at the tables."
+      }
+    ]
   }
 ]
