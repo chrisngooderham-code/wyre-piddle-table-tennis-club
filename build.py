@@ -148,7 +148,7 @@ def honours_card(title,desc,key):
   elif runner and not w.get('photo_includes_runner_up'):
    photos+=f'<figure><figcaption><b>Runner-up:</b> {runner}</figcaption></figure>'
   grid_style=' style="grid-template-columns:1fr"' if wide else ''
-  records.append(f'<div class="honour-year"><h4>{esc(str(w["year"]))}</h4><div class="winner-grid{" single-photo" if w.get("photo_includes_runner_up") else ""}"{grid_style}>{photos}</div></div>')
+  records.append(f'<div class="honour-year"><h4>{esc(w.get("display_year",str(w["year"])))}</h4><div class="winner-grid{" single-photo" if w.get("photo_includes_runner_up") else ""}"{grid_style}>{photos}</div></div>')
  return f'<article class="honour-card"><h3>{esc(title)}</h3><p>{esc(desc)}</p>{"".join(records)}</article>'
 
 hbody+=section('<div id="honours">'+sh('Annual club competitions','Celebrating our champions and runners-up through the years.')+'<div class="grid-2">'+honours_card('Ray Griffiths Memorial Cup','An annual competition in memory of the club’s founder.','ray_griffiths_memorial_cup')+honours_card('Novice Singles','Our annual novice singles competition.','novice_singles')+'</div></div>','soft')
