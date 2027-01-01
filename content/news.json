@@ -29,7 +29,7 @@
   },
   {
     "slug": "club-competition-winners-2026",
-    "date": "2026-12-30",
+    "date": null,
     "category": "Achievements",
     "title": "2026 Ray Griffiths Memorial Cup and Novice Singles",
     "summary": "Congratulations to Sam Butts and Alex Brousas, and to Gabriel, our 2026 competition winners.",
@@ -58,11 +58,13 @@
       }
     ],
     "link": "history.html#honours",
-    "linkLabel": "Explore the club honours archive"
+    "linkLabel": "Explore the club honours archive",
+    "display_date": "January 2026",
+    "sort_date": "2026-01-01"
   },
   {
     "slug": "worcester-league-championships-2026",
-    "date": "2026-12-30",
+    "date": null,
     "category": "League",
     "title": "Wyre Piddle celebrates success at the 2026 league championships",
     "summary": "Our club hosted the Worcester Table Tennis League annual championships, with five titles won by Wyre Piddle players and a number of runners-up.",
@@ -96,11 +98,13 @@
         "url": "https://worcester.ttleagues.com/article/wttlwinnerphotos2526",
         "label": "League winner photographs"
       }
-    ]
+    ],
+    "display_date": "June 2026",
+    "sort_date": "2026-06-01"
   },
   {
     "slug": "brendan-praet-inspirational-story-2026",
-    "date": "2026-12-30",
+    "date": null,
     "category": "Achievements",
     "title": "Brendan Praet wins Inspirational Story of the Year",
     "summary": "Congratulations to Wyre Piddle’s Brendan Praet on his national Pride of Table Tennis award.",
@@ -114,11 +118,13 @@
         "url": "https://worcester.ttleagues.com/article/inspirationalplayeroftheyearfinalist2026",
         "label": "Read the league’s report"
       }
-    ]
+    ],
+    "display_date": "June 2026",
+    "sort_date": "2026-06-01"
   },
   {
     "slug": "wyre-sparks-team-of-the-month-march-2026",
-    "date": "2026-12-30",
+    "date": null,
     "category": "League",
     "title": "Wyre Sparks featured as March 2026 Team of the Month",
     "summary": "The Worcester Table Tennis League recognised Wyre Sparks after a strong 2025/26 Division 2 campaign.",
@@ -132,7 +138,9 @@
         "url": "https://worcester.ttleagues.com/article/teamofthemonthmarch2026",
         "label": "Read the Team of the Month feature"
       }
-    ]
+    ],
+    "display_date": "March 2026",
+    "sort_date": "2026-03-01"
   },
   {
     "slug": "tte-membership-guide",

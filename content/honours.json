@@ -11,10 +11,10 @@
     },
     {
       "year": 2025,
-      "winner": "Andy Howe and Eamon Tan",
+      "winner": "Eamon Tan and Andy Howe",
       "runner_up": "Joseph Lobbs and Hamish Kennedy",
       "image": "assets/2025-ray-griffiths-cup-winners.webp",
-      "alt": "Andy Howe and Eamon Tan with the 2025 Ray Griffiths Memorial Cup and their trophies",
+      "alt": "Eamon Tan and Andy Howe with the 2025 Ray Griffiths Memorial Cup and their trophies",
       "runner_up_image": "assets/2025-ray-griffiths-cup-runners-up.webp",
       "runner_up_alt": "Joseph Lobbs and Hamish Kennedy at the 2025 Ray Griffiths Memorial Cup trophy presentation",
       "wide_photos": true
@@ -22,12 +22,12 @@
     {
       "year": 2024,
       "display_year": "January 2024 – inaugural competition",
-      "winner": "Alex Meadows and Dave Worth",
-      "runner_up": "Sam Butts and Karen Broughton",
+      "winner": "Dave Worth and Alex Meadows",
+      "runner_up": "Karen Broughton and Sam Butts",
       "image": "assets/2024-ray-griffiths-cup-winners.webp",
-      "alt": "Alex Meadows and Dave Worth at the inaugural Ray Griffiths Memorial Cup trophy presentation in January 2024",
+      "alt": "Dave Worth and Alex Meadows at the inaugural Ray Griffiths Memorial Cup trophy presentation in January 2024",
       "runner_up_image": "assets/2024-ray-griffiths-cup-runners-up.webp",
-      "runner_up_alt": "Sam Butts and Karen Broughton at the inaugural Ray Griffiths Memorial Cup trophy presentation in January 2024"
+      "runner_up_alt": "Karen Broughton and Sam Butts at the inaugural Ray Griffiths Memorial Cup trophy presentation in January 2024"
     }
   ],
   "novice_singles": [

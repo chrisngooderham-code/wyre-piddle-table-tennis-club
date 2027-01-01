@@ -19,3 +19,17 @@
 .winner-grid.single-photo{grid-template-columns:1fr;max-width:240px;margin-inline:auto}
 .winner-grid.single-photo img{height:340px}
 @media(max-width:500px){.honour-card{padding:18px}.winner-grid img{height:240px}.winner-grid.single-photo img{height:auto;max-height:380px}}
+
+/* TT Awards Pathway: original award artwork with responsive, readable captions. */
+.ttap-mini-badges{display:flex;justify-content:center;align-items:center;gap:7px;margin:0 0 12px}
+.ttap-mini-badges img{width:clamp(47px,5.2vw,69px);height:auto;object-fit:contain}
+.ttap-heading{margin:14px 0 17px}.ttap-heading h3{font-size:1.6rem}.ttap-heading p{color:var(--muted);margin-top:7px}
+.ttap-milestones{margin-top:35px}
+.ttap-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.ttap-award{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px 16px;text-align:center}
+.ttap-award>img{width:124px;height:124px;object-fit:contain;margin:0 auto 16px}
+.ttap-award h4{font-size:1.24rem;letter-spacing:-.02em}
+.ttap-award-level{font-weight:700;color:var(--red-dark);font-size:.8rem;letter-spacing:.025em;margin-top:5px}
+.ttap-award p:not(.ttap-award-level){font-size:.93rem;color:var(--muted);line-height:1.5;margin-top:9px}
+@media(max-width:850px){.ttap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ttap-mini-badges img{width:62px}}
+@media(max-width:480px){.ttap-grid{grid-template-columns:1fr;gap:10px}.ttap-award{display:grid;grid-template-columns:90px minmax(0,1fr);gap:14px;align-items:center;text-align:left;padding:15px}.ttap-award>img{width:90px;height:90px;margin:0}.ttap-award h4{font-size:1.15rem}.ttap-mini-badges img{width:clamp(40px,13vw,64px)}}
