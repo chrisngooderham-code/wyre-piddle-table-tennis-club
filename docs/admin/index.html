@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://api.github.com; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>Club website editor | Wyre Piddle TTC</title>
+  <link rel="icon" href="../assets/club-logo.jpg">
+  <link rel="stylesheet" href="editor.css">
+  <script defer src="editor.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="../"><img src="../assets/club-logo.jpg" alt=""><span>Wyre Piddle <small>TABLE TENNIS CLUB</small></span></a>
+  <div class="top-actions"><a href="../" target="_blank" rel="noopener noreferrer">View website ↗</a><button id="logout" type="button" class="secondary" hidden>Sign out</button></div>
+</header>
+<main id="main">
+  <section id="login" class="login-card">
+    <h1>Club website editor</h1>
+    <p>Sign in to manage the club’s news, competition records, league teams and practice information.</p>
+    <form id="login-form" autocomplete="off">
+      <label for="token">GitHub access token</label>
+      <div class="token-row"><input id="token" type="password" autocomplete="off" required placeholder="Your fine-grained GitHub token" spellcheck="false"><button type="submit" id="sign-in">Sign in</button></div>
+      <p class="hint">Your token is sent only to GitHub and kept in this tab’s memory until you sign out or close it. Never share it.</p>
+      <p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Create or renew a GitHub access token ↗</a></p>
+      <details><summary>First-time setup</summary><ol><li>Sign into GitHub as <strong>chrisngooderham-code</strong>.</li><li>Create a fine-grained token named “Wyre Piddle website editor”, with an expiry (for example, 90 days).</li><li>Choose only the repository <strong>wyre-piddle-table-tennis-club</strong>.</li><li>Set repository <strong>Contents</strong> to Read and write. Metadata read access is added by GitHub. Leave all other permissions unset.</li><li>Copy the token somewhere secure, such as a password manager, then paste it here. Do not use your GitHub password.</li></ol></details>
+    </form>
+  </section>
+  <div id="status" role="status" aria-live="polite" hidden></div>
+  <section id="workspace" hidden>
+    <div class="workspace-head"><div><h1>Website editor</h1><p id="account"></p></div><div class="publish-controls"><span id="changes" class="pill">No changes</span><button type="button" class="secondary" id="discard" disabled>Discard changes</button><button type="button" id="review" disabled>Review & publish</button></div></div>
+    <div class="layout">
+      <nav aria-label="Editor sections"><button data-tab="news" class="selected">News articles</button><button data-tab="honours">Annual competitions</button><button data-tab="teams">League teams</button><button data-tab="settings">Practice & fees</button><a href="https://github.com/chrisngooderham-code/wyre-piddle-table-tennis-club/actions" target="_blank" rel="noopener noreferrer">Publishing status ↗</a></nav>
+      <div id="panel" class="panel"></div>
+    </div>
+    <p class="footnote">Edits stay in your browser until you publish. Photographs and names become public; use approved club photographs only and never upload completed membership forms or private contact details.</p>
+  </section>
+</main>
+<dialog id="review-dialog"><div class="dialog-body"><h2>Review changes</h2><p>Review your draft before publishing to the live site.</p><div id="review-content"></div><p class="hint">Publishing creates one GitHub commit and starts the automatic website build. It can take a few minutes to appear online.</p><label class="check"><input type="checkbox" id="consent"> I have checked the changes and have permission to publish any photographs and personal details.</label><div class="actions"><button id="cancel-review" type="button" class="secondary">Keep editing</button><button id="publish" type="button" disabled>Publish website</button></div></div></dialog>
+</body>
+</html>
